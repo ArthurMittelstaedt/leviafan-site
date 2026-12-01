@@ -315,9 +315,9 @@ footer p {
 
 /* The studio's networks: a short invitation, then round icon buttons, above the footer links. */
 footer .follow {
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   font-family: "Bungee", sans-serif;
-  font-size: 0.95rem;
+  font-size: 1.15rem;
   color: var(--paper);
 }
 
