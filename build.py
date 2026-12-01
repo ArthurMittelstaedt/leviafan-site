@@ -241,6 +241,28 @@ def _page_url(lang: str, slug: str) -> str:
     return f"{_prefix(shown)}{slug}/"
 
 
+# The studio's social networks, shown in every footer: (name, address, icon drawn in SVG).
+SOCIALS = (
+    ("YouTube", "https://www.youtube.com/@leviafan_studio",
+     '<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/>'),
+    ("Instagram", "https://www.instagram.com/leviafan_std/",
+     '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/>'
+     '<circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/>'),
+    ("TikTok", "https://www.tiktok.com/@leviafan_studio",
+     '<path d="M13.5 3.5v11a3.5 3.5 0 1 1-3.5-3.5"/><path d="M13.5 3.5c.5 2.6 2.4 4.3 5 4.5"/>'),
+)
+
+
+def _social_links() -> str:
+    return "\n".join(
+        f'<a href="{url}" aria-label="{name}" title="{name}" rel="me noopener" target="_blank">'
+        f'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" '
+        f'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+        f'{icon}</svg></a>'
+        for name, url, icon in SOCIALS
+    )
+
+
 # Set in the browser when the visitor picks a language in the menu.
 LANGUAGE_CHOSEN_KEY = "leviafan-language-chosen"
 
@@ -315,6 +337,9 @@ def _layout(lang: str, title: str, body: str, slug: str = "") -> str:
 {body}
 </main>
 <footer>
+<nav class="socials">
+{_social_links()}
+</nav>
 <p>{footer_links}</p>
 <p>{t['contact']} <a href="mailto:{CONTACT}">{CONTACT}</a></p>
 <p>© Leviafan</p>
