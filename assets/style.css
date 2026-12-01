@@ -179,6 +179,7 @@ header .brand img {
 :lang(tr) h1,
 :lang(tr) h2,
 :lang(tr) .tagline,
+:lang(tr) .follow,
 :lang(tr) .app-name {
   text-transform: uppercase;
 }
@@ -312,7 +313,14 @@ footer p {
   margin: 6px 0;
 }
 
-/* The studio's networks: round icon buttons, above the footer links. */
+/* The studio's networks: a short invitation, then round icon buttons, above the footer links. */
+footer .follow {
+  margin-bottom: 10px;
+  font-family: "Bungee", sans-serif;
+  font-size: 0.95rem;
+  color: var(--paper);
+}
+
 .socials {
   display: flex;
   justify-content: center;

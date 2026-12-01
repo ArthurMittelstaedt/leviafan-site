@@ -51,6 +51,7 @@ LANGUAGES = {
         "badge_alt": "Get it on Google Play",
         "badge": "en_us/en",
         "store_hl": "en",
+        "follow": "Follow us",
         "contact": "Contact:",
         "titles": ("Privacy policy", "Terms of use", "Delete your data", "Legal notice"),
     },
@@ -64,6 +65,7 @@ LANGUAGES = {
         "badge_alt": "Disponible sur Google Play",
         "badge": "fr_fr/fr",
         "store_hl": "fr",
+        "follow": "Suivez-nous",
         "contact": "Contact :",
         "titles": ("Politique de confidentialité", "Conditions d'utilisation",
                    "Supprimer vos données", "Mentions légales"),
@@ -78,6 +80,7 @@ LANGUAGES = {
         "badge_alt": "Disponible en Google Play",
         "badge": "es_es/es",
         "store_hl": "es",
+        "follow": "Síguenos",
         "contact": "Contacto:",
         "titles": ("Política de privacidad", "Condiciones de uso", "Eliminar tus datos",
                    "Aviso legal"),
@@ -92,6 +95,7 @@ LANGUAGES = {
         "badge_alt": "Disponível no Google Play",
         "badge": "pt_br/pt-br",
         "store_hl": "pt-BR",
+        "follow": "Siga-nos",
         "contact": "Contato:",
         "titles": ("Política de Privacidade", "Termos de Uso", "Excluir seus dados",
                    "Aviso legal"),
@@ -106,6 +110,7 @@ LANGUAGES = {
         "badge_alt": "Jetzt bei Google Play",
         "badge": "de_de/de",
         "store_hl": "de",
+        "follow": "Folge uns",
         "contact": "Kontakt:",
         "titles": ("Datenschutzerklärung", "Nutzungsbedingungen", "Deine Daten löschen",
                    "Impressum"),
@@ -120,6 +125,7 @@ LANGUAGES = {
         "badge_alt": "Disponibile su Google Play",
         "badge": "it_it/it",
         "store_hl": "it",
+        "follow": "Seguici",
         "contact": "Contatti:",
         "titles": ("Informativa sulla privacy", "Condizioni d'uso", "Eliminare i tuoi dati",
                    "Note legali"),
@@ -134,6 +140,7 @@ LANGUAGES = {
         "badge_alt": "Google Play'den alın",
         "badge": "tr_tr/tr",
         "store_hl": "tr",
+        "follow": "Bizi takip et",
         "contact": "İletişim:",
         "titles": ("Gizlilik Politikası", "Kullanım Koşulları", "Verilerini sil",
                    "Yasal bildirim"),
@@ -148,6 +155,7 @@ LANGUAGES = {
         "badge_alt": "Temukan di Google Play",
         "badge": "id_id/id",
         "store_hl": "id",
+        "follow": "Ikuti kami",
         "contact": "Kontak:",
         "titles": ("Kebijakan Privasi", "Ketentuan Penggunaan", "Hapus data kamu",
                    "Pemberitahuan hukum"),
@@ -162,6 +170,7 @@ LANGUAGES = {
         "badge_alt": "Pobierz z Google Play",
         "badge": "pl_pl/pl",
         "store_hl": "pl",
+        "follow": "Obserwuj nas",
         "contact": "Kontakt:",
         "titles": ("Polityka prywatności", "Warunki korzystania", "Usuń swoje dane",
                    "Nota prawna"),
@@ -176,6 +185,7 @@ LANGUAGES = {
         "badge_alt": "Tải nội dung trên Google Play",
         "badge": "vi_vn/vi",
         "store_hl": "vi",
+        "follow": "Theo dõi chúng tôi",
         "contact": "Liên hệ:",
         "titles": ("Chính sách quyền riêng tư", "Điều khoản sử dụng", "Xóa dữ liệu của bạn",
                    "Thông báo pháp lý"),
@@ -337,6 +347,7 @@ def _layout(lang: str, title: str, body: str, slug: str = "") -> str:
 {body}
 </main>
 <footer>
+<p class="follow">{t['follow']}</p>
 <nav class="socials">
 {_social_links()}
 </nav>
