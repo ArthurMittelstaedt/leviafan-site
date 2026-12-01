@@ -7,7 +7,6 @@ fr/, es/, pt-br/…), app-ads.txt and CNAME. Commit the result: GitHub Pages ser
 they are.
 """
 
-import hashlib
 import html
 import json
 import re
@@ -274,12 +273,6 @@ def _social_links() -> str:
     )
 
 
-def _asset_version(path: str) -> str:
-    """A short fingerprint of a file, added to its address: a browser that kept an older copy
-    loads the new one as soon as the file changes."""
-    return hashlib.sha1((ROOT / path).read_bytes()).hexdigest()[:8]
-
-
 # Set in the browser when the visitor picks a language in the menu.
 LANGUAGE_CHOSEN_KEY = "leviafan-language-chosen"
 
@@ -340,7 +333,7 @@ def _layout(lang: str, title: str, body: str, slug: str = "") -> str:
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/style.css?v={_asset_version('assets/style.css')}">
+<link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
 <header>
