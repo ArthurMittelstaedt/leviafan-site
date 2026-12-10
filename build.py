@@ -36,7 +36,7 @@ PAGES = {
 # Help pages of a game, opened from the game itself (not linked in the footer). Same shape as
 # PAGES; a language without its text falls back to the English page (the game links to it).
 GUIDES = {
-    "snake3d/leaderboards": ("leaderboards", ("en", "fr")),
+    "snake3d/leaderboards": ("leaderboards", None),
 }
 
 # The game on Google Play; "hl" picks the language of the store page.
