@@ -33,6 +33,12 @@ PAGES = {
     "legal-notice": ("legal_notice", ("en", "fr")),
 }
 
+# Help pages of a game, opened from the game itself (not linked in the footer). Same shape as
+# PAGES; a language without its text falls back to the English page (the game links to it).
+GUIDES = {
+    "snake3d/leaderboards": ("leaderboards", ("en", "fr")),
+}
+
 # The game on Google Play; "hl" picks the language of the store page.
 STORE_URL = "https://play.google.com/store/apps/details?id=com.leviafan.snake3d&hl={hl}"
 # Google's official "Get it on Google Play" badge, in each language (images served by Google).
@@ -242,7 +248,7 @@ def _prefix(lang: str) -> str:
 
 
 def _languages_of(slug: str) -> tuple[str, ...]:
-    return PAGES[slug][1] or tuple(LANGUAGES)
+    return ({**PAGES, **GUIDES}[slug][1]) or tuple(LANGUAGES)
 
 
 def _page_url(lang: str, slug: str) -> str:
@@ -402,7 +408,7 @@ def build() -> None:
     for lang, t in LANGUAGES.items():
         home = _home(lang, t)
         _write(f"{_prefix(lang)[1:]}index.html", _layout(lang, "Leviafan", home))
-        for slug, (source, _langs) in PAGES.items():
+        for slug, (source, _langs) in {**PAGES, **GUIDES}.items():
             if lang not in _languages_of(slug):
                 continue
             text = (CONTENT / f"{source}_{lang}.md").read_text(encoding="utf-8")
