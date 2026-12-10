@@ -21,18 +21,3 @@ New Play Games profiles are **private** by default, and Google only shows player
 You can also get there from your phone's settings: **Google** → **All services** → **Play Games** → **Privacy & Settings**.
 
 *The names of these menus can vary a little from one phone or Google Play version to another.*
-
-## Which games count
-
-- **Normal games** on a level, with the character you picked.
-- Not counted: the tutorial, challenges, and "Try me!" games with a character you don't own yet.
-- Only your best score is kept, on the leaderboard of the level **and** on the leaderboard of the character.
-- A score made offline or before signing in is not lost: your best scores are sent again as soon as you are signed in.
-
-## The weekly leaderboard
-
-"This week" starts over every week, on Sunday at midnight, Pacific time (Google's time zone for Play Games).
-
-## Still not there?
-
-Write to us at **studio.leviafan@hotmail.com** with your gamer name: we will look into it.
