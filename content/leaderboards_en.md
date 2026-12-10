@@ -16,7 +16,7 @@ New Play Games profiles are **private** by default, and Google only shows player
 - Tap your **profile picture**, top right.
 - Tap **Settings**, then **General**, then **Play Games profile**.
 - Tap **Privacy & Settings**.
-- Choose **Public profile**.
+- Turn off **Make profile private**.
 
 You can also get there from your phone's settings: **Google** → **All services** → **Play Games** → **Privacy & Settings**.
 

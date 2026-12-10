@@ -14,9 +14,9 @@ Les nouveaux profils Play Jeux sont **privés** par défaut, et Google ne montre
 
 - Ouvre l'application **Google Play**.
 - Touche ta **photo de profil**, en haut à droite.
-- Touche **Paramètres**, puis **Général**, puis **Profil Play Jeux**.
+- Touche **Paramètres**, puis **Général**, puis **Profil Play Games**.
 - Touche **Confidentialité et paramètres**.
-- Choisis **Profil public**.
+- Décoche **Rendre le profil privé**.
 
 Tu peux aussi y aller depuis les paramètres du téléphone : **Google** → **Tous les services** → **Play Jeux** → **Confidentialité et paramètres**.
 
