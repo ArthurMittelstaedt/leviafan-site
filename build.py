@@ -379,8 +379,10 @@ def markdown_to_html(source: str) -> tuple[str, str]:
             lines = lines[1:]
             if not lines:
                 continue
-        if lines[0].startswith("## "):
-            blocks.append(f"<h2>{_inline(lines[0][3:].strip())}</h2>")
+        heading = re.fullmatch(r"(#{2,3}) (.+)", lines[0])
+        if heading:
+            tag = f"h{len(heading[1])}"
+            blocks.append(f"<{tag}>{_inline(heading[2].strip())}</{tag}>")
             lines = lines[1:]
             if not lines:
                 continue
